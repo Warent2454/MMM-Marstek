@@ -1,0 +1,21 @@
+{
+    "LOADING": "Loading...",
+    "SOC": "Battery",
+    "STATE": "Status",
+    "CHARGING": "Charging",
+    "DISCHARGING": "Discharging",
+    "IDLE": "Idle",
+    "PASSIVE": "Passive",
+    "POWER": "Power",
+    "SOLAR": "Solar",
+    "GRID_IMPORT": "Grid Import",
+    "GRID_EXPORT": "Grid Export",
+    "TEMP": "Temperature",
+    "MODE": "Mode",
+    "TOTAL_SOLAR": "Total Solar",
+    "TOTAL_GRID_IMPORT": "Total Import",
+    "TOTAL_GRID_EXPORT": "Total Export",
+    "TOTAL_LOAD": "Total Load",
+    "CT_POWER": "CT Power",
+    "CAPACITY": "Capacity"
+}

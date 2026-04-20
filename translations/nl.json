@@ -1,0 +1,21 @@
+{
+    "LOADING": "Laden...",
+    "SOC": "Batterij",
+    "STATE": "Status",
+    "CHARGING": "Opladen",
+    "DISCHARGING": "Ontladen",
+    "IDLE": "Inactief",
+    "PASSIVE": "Passief",
+    "POWER": "Vermogen",
+    "SOLAR": "Zonne-energie",
+    "GRID_IMPORT": "Net Import",
+    "GRID_EXPORT": "Net Export",
+    "TEMP": "Temperatuur",
+    "MODE": "Modus",
+    "TOTAL_SOLAR": "Totaal Zon",
+    "TOTAL_GRID_IMPORT": "Totaal Import",
+    "TOTAL_GRID_EXPORT": "Totaal Export",
+    "TOTAL_LOAD": "Totaal Verbruik",
+    "CT_POWER": "CT Vermogen",
+    "CAPACITY": "Capaciteit"
+}

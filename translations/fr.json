@@ -1,0 +1,22 @@
+{
+    "LOADING": "Chargement...",
+    "SOC": "Batterie",
+    "STATE": "État",
+    "CHARGING": "En charge",
+    "DISCHARGING": "Décharge",
+    "IDLE": "Inactif",
+    "PASSIVE": "Passif",
+    "POWER": "Puissance",
+    "SOLAR": "Solaire",
+    "GRID_IMPORT": "Import Réseau",
+    "GRID_EXPORT": "Export Réseau",
+    "TEMP": "Température",
+
+    "MODE": "Mode",
+    "TOTAL_SOLAR": "Total Solaire",
+    "TOTAL_GRID_IMPORT": "Total Import",
+    "TOTAL_GRID_EXPORT": "Total Export",
+    "TOTAL_LOAD": "Total Conso.",
+    "CT_POWER": "Puissance CT",
+    "CAPACITY": "Capacité"
+}

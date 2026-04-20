@@ -1,0 +1,20 @@
+{
+  "name": "MMM-Marstek",
+  "version": "1.0.0",
+  "description": "MagicMirror² module to display Marstek Venus E home battery status via the local UDP API.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Warent2454/MMM-Marstek.git"
+  },
+  "keywords": [
+    "magic mirror",
+    "marstek",
+    "venus e",
+    "home battery",
+    "energy storage",
+    "module"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
